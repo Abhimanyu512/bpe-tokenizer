@@ -1,0 +1,14 @@
+#Add this to repo, update name to env name and use command: conda env create -f environment.yml
+
+name: bpe-tokenizer
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13
+  - pip
+  - pip:
+      - pytest
+      - tiktoken
+      - jupyterlab
+      - regex
+      - sentencepiece
